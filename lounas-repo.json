@@ -1,0 +1,20 @@
+﻿[
+  {
+    "ApplicableVersion": "any",
+    "Name": "SimpleCut",
+    "DownloadLinkInstall": "https://github.com/Lunarisnia/SimpleCut/releases/download/1.0.0/SimpleCut-1.0.0.zip",
+    "AssemblyVersion": "1.0.0",
+    "DownloadLinkUpdate": "https://github.com/Lunarisnia/SimpleCut/releases/download/1.0.0/SimpleCut-1.0.0.zip",
+    "Description": "Automatically updates the prices of your marketboard listings to undercut competing listings.",
+    "Author": "Louna",
+    "Tags": [
+      "marketboard",
+      "undercutting",
+      "automation"
+    ],
+    "Punchline": "Automatically undercut your marketboard listings.",
+    "IconUrl": "https://raw.githubusercontent.com/Lunarisnia/SimpleCut/1.0.0/Data/Logo.png",
+    "RepoUrl": "https://github.com/Lunarisnia/SimpleCut",
+    "DalamudApiLevel": 13
+  }
+]
