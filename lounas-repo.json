@@ -17,6 +17,6 @@
     "Punchline": "Automatically undercut your marketboard listings.",
     "IconUrl": "https://raw.githubusercontent.com/Lunarisnia/SimpleCut/1.0.0/Data/Logo.png",
     "RepoUrl": "https://github.com/Lunarisnia/SimpleCut",
-    "DalamudApiLevel": 13
+    "DalamudApiLevel": 15
   }
 ]
