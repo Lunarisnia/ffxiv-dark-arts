@@ -6,6 +6,7 @@
     "AssemblyVersion": "1.0.0",
     "DownloadLinkUpdate": "https://github.com/Lunarisnia/SimpleCut/releases/download/1.0.0/SimpleCut-1.0.0.zip",
     "Description": "Automatically updates the prices of your marketboard listings to undercut competing listings.",
+    "IsHide": "False",
     "Author": "Louna",
     "Tags": [
       "marketboard",
